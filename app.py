@@ -177,7 +177,7 @@ def add_species():
         db.session.add(sp)
         db.session.commit()
         flash("Đã thêm loài mới.")
-        return redirect(url_for("species_detail", species_id=sp.id))
+        return redirect(url_for("detail_species", species_id=sp.id))
     return render_template("form.html", species=None)
 
 @app.route("/edit/<int:species_id>", methods=["GET", "POST"])
